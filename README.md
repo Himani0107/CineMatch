@@ -1,5 +1,7 @@
 # 🎬 CineMatch – Content-Based Movie Recommendation System
 
+Deployed link: https://cinematch-eqpxpzifnvhbd3cn5n9mta.streamlit.app/
+
 **Discover your next favourite movie with Machine Learning!**
 
 CineMatch is a content-based movie recommendation system that suggests movies similar to a user's selected movie using Natural Language Processing (NLP) and machine learning techniques.
